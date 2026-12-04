@@ -1,0 +1,15 @@
+{
+  "platform": "Arena Agent Mode",
+  "project": "arena-agent-mode-reconstruction",
+  "test_id": "test-02",
+  "category": "software_engineering",
+  "chat_id": "chat-02",
+  "experiment_status": "not_run",
+  "prompt": null,
+  "response": null,
+  "observations": [],
+  "limitations": [
+    "No original transcript has been supplied."
+  ],
+  "source": "Manual experiment record; pending execution."
+}
